@@ -1,0 +1,13 @@
+# File di ambiente
+.env
+
+# Indice FAISS generato
+faiss_index/
+
+# Cache di Python
+__pycache__/
+*.pyc
+
+# Cartelle di configurazione IDE
+.vscode/
+.idea/
